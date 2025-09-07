@@ -1,11 +1,11 @@
-# 🏠 Gurgaon Housing Price Predictor (from scratch with NumPy)
+# Gurgaon Housing Price Predictor (from scratch with NumPy)
 
 This project demonstrates how to build a **Linear Regression model from scratch** (using only NumPy) to predict housing prices in Gurgaon.  
 It is intended as both a **learning resource** and a **mini-project** for practicing machine learning fundamentals.
 
 ---
 
-## 📂 Repository Contents
+## Repository Contents
 
 - **`Gurgaon Housing Price Predictor - sector-specific.ipynb`**  
   The main Jupyter Notebook. Includes:
@@ -30,7 +30,7 @@ It is intended as both a **learning resource** and a **mini-project** for practi
 
 ---
 
-## 🚀 Project Goals
+## Project Goals
 
 - Practice **NumPy linear algebra** for ML.  
 - Show how **linear regression** works under the hood.  
@@ -43,7 +43,7 @@ It is intended as both a **learning resource** and a **mini-project** for practi
 
 ---
 
-## 📊 Model Details
+## Model Details
 
 Linear regression assumes:
 
@@ -64,7 +64,7 @@ $$
 
 ---
 
-## ⚠️ Caveats
+## Caveats
 
 - The coefficients ($\beta$) are estimated from only **12 real listings**, so they are **unstable and not market-accurate**.  
 - Synthetic data is for **practice and experimentation**, not real estate valuation.  
@@ -72,7 +72,7 @@ $$
 
 ---
 
-## 🛠️ How to Run
+## How to Run
 
 1. Clone this repo:
 
