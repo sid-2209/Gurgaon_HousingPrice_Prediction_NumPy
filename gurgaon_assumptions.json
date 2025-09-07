@@ -1,0 +1,18 @@
+{
+  "theta_used": [
+    11.01665969,
+    0.00261573599,
+    -0.887626878,
+    -0.64073244,
+    0.195890429
+  ],
+  "theta_units": "Price in Crores (Intercept, Size_coef per sqft, Bedrooms_coef, Distance_coef per km, Age_coef per year)",
+  "noise_std_cr_default": 1.5,
+  "sector_profiles": {
+    "Sector_54": "larger villas, size 3000-9000 sqft, bedrooms 4-6, distance 6-14 km, age 0-15 yrs",
+    "DLF_Phase_2": "mix of apartments and villas, size 800-3500 sqft, bedrooms 2-5, distance 3-9 km, age 0-25 yrs",
+    "Sohna_Road": "variable sizes 600-5000 sqft, bedrooms 1-5, distance 12-30 km, age 0-20 yrs",
+    "Palam_Vihar": "smaller apartments 700-1800 sqft, bedrooms 1-4, distance 10-22 km, age 5-30 yrs"
+  },
+  "notes": "These assumptions are approximate. Coefficients derived from 12 sample listings are unstable; use synthetic data for experiments, not market valuation."
+}
